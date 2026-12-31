@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برنامج محمد يوسف ڨرفي</title>
+<style>
+body{font-family:Arial;background:#0f0f0f;color:white;margin:0;padding:15px}
+.header{background:#ffcc00;color:#000;padding:20px;border-radius:15px;text-align:center}
+.header h1{margin:0;font-size:28px}
+.header p{margin:5px 0 0}
+.card{background:#1e1e1e;padding:15px;border-radius:15px;margin-top:15px}
+.card h2{color:#ffcc00;margin-top:0}
+.ex{display:flex;justify-content:space-between;align-items:center;background:#2a2a2a;padding:12px;border-radius:10px;margin:8px 0}
+.ex b{font-size:16px}
+button{background:#ffcc00;border:none;padding:8px 14px;border-radius:8px;font-weight:bold}
+.done{background:#00c853 !important;color:white}
+.note{background:#222;padding:15px;border-radius:15px;margin-top:15px;text-align:center;color:#ccc}
+.timer{text-align:center;margin-top:10px}
+.timer button{background:white;color:black}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>أهلا يا بطل 💪</h1>
+<h1>محمد يوسف ڨرفي</h1>
+<p>رحلتك بدأت، ونحن معك خطوة بخطوة</p>
+</div>
+
+<div class="card"><h2>🔥 قبل ما تبدا: 5 دقائق إحماء</h2><p>جري في بلاصتك + تحريك كتاف ومعصم</p></div>
+
+<div class="card"><h2>الاثنين - Push</h2>
+<div class="ex"><span><b>بوش اب</b><br>15 عدة × 3 مجموعات</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div>
+<div class="ex"><span><b>بلانك</b><br>30 ثانية × 3 مجموعات</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div></div>
+
+<div class="card"><h2>الأربعاء - Pull</h2>
+<div class="ex"><span><b>سحب منشفة راقد</b><br>10 عدات × 2 مجموعات</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div>
+<div class="ex"><span><b>تجديف على المكتب</b><br>7 عدات × 3 مجموعات</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div></div>
+
+<div class="card"><h2>الجمعة - Legs + مهارة</h2>
+<div class="ex"><span><b>محاولات Elbow Lever</b><br>10 دقائق محاولات خفيفة</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div>
+<div class="ex"><span><b>سكوات</b><br>15 عدة × 3 مجموعات</span><button onclick="this.classList.toggle('done');this.textContent=this.classList.contains('done')?'تم ✅':'تم'">تم</button></div></div>
+
+<div class="timer"><h3>⏱️ مؤقت الراحة: <span id="t">90</span> ثانية</h3><button onclick="startTimer()">ابدأ الراحة</button></div>
+
+<div class="note">التقنية قبل العدد، والاستمرارية أهم من القوة<br><b>كوتش شاهين</b></div>
+
+<script>
+let s=90, iv;
+function startTimer(){clearInterval(iv);s=90;iv=setInterval(()=>{s--;document.getElementById('t').textContent=s;if(s<=0)clearInterval(iv)},1000)}
+</script>
+</body>
+</html>
